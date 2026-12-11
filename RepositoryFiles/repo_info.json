@@ -1,5 +1,5 @@
 {
-  "name": "Repository name",
-  "maintainer": "Repository maintainer",
-  "description": "Explain the usage precautions of this repository to users."
+  "name": "Utkarsh's PrecisEQ repo",
+  "maintainer": "soul-99",
+  "description": "AirPods Pro 3: RMS average of 5 measurements (crinacle, headphones.com, IEM archive, RTINGS, SoundGuys), 1/24-oct smoothed, no correction above 9-12 kHz. Use with the Flat target for custom SOFA spatial audio."
 }
